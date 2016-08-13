@@ -8,9 +8,9 @@ Add yourself to the list, but note: that's probably an [overt act](https://www.l
 * [Paul Ohm](http://paulohm.com/)
 * [William Palin](https://github.com/flooie)
 * [V. David Zvenyach](https://esq.io)
+* [Paul Gowder](http://paul-gowder.com)
 
 ## Pending
 
 * [Joe Frankle]()
 * [Joe Mornin](https://github.com/morninj)
-* [Paul Gowder]()
